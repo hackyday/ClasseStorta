@@ -2,12 +2,49 @@
 
 **GUI alternativa moderna, pulita e veloce per [ClasseViva](https://web.spaggiari.eu)**
 
-Userscript open-source (MIT) che sostituisce l'interfaccia ufficiale di ClasseViva con un client web completamente ridisegnato: sidebar fissa, tema dark-first, login rinnovato, dashboard con To-Do e widget, agenda in elenco/calendario, voti con pannello recupero, e molto altro.
+Userscript e **estensioni browser** open-source (MIT) che sostituiscono l'interfaccia ufficiale di ClasseViva con un client web completamente ridisegnato: sidebar fissa, tema dark-first, login rinnovato, dashboard con To-Do e widget, agenda in elenco/calendario, voti con pannello recupero, e molto altro.
 
 > **Autore:** [mirko messina / hackyday](https://github.com/hackyday)  
 > **Versione attuale:** 4.6  
 > **Licenza:** MIT  
 > **Script completo:** [Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva)
+
+---
+
+## Download / versioni
+
+| Versione | Branch / link | Formato |
+|----------|---------------|---------|
+| **Userscript** | [Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva) | `.user.js` (Tampermonkey / Violentmonkey) |
+| **Chromium** (Chrome, Edge, Brave, Opera, Arc…) | branch [`extension/chromium`](https://github.com/hackyday/ClasseStorta/tree/extension/chromium) | Manifest V3 |
+| **Firefox** | branch [`extension/firefox`](https://github.com/hackyday/ClasseStorta/tree/extension/firefox) | Manifest V2 + gecko id |
+
+I pacchetti offline completi (`.zip` / `.xpi` con `content.js` integrato) sono nella **Release v4.6** (o generabili dalle cartelle dei branch).
+
+---
+
+## Installazione
+
+### 1. Userscript (consigliato per aggiornamenti automatici)
+
+1. Installa [Tampermonkey](https://www.tampermonkey.net/) o [Violentmonkey](https://violentmonkey.github.io/)
+2. Installa da [Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva)
+3. Apri [web.spaggiari.eu](https://web.spaggiari.eu)
+
+### 2. Estensione Chromium
+
+1. Scarica / clona il branch `extension/chromium`, **oppure** estrai lo zip della release
+2. Apri `chrome://extensions` (o `edge://extensions`)
+3. Attiva **Modalità sviluppatore**
+4. **Carica estensione non pacchettizzata** → seleziona la cartella dell'estensione
+
+### 3. Estensione Firefox
+
+1. Scarica / clona il branch `extension/firefox`, **oppure** usa il file `.xpi` della release
+2. Apri `about:debugging#/runtime/this-firefox`
+3. **Carica componente aggiuntivo temporaneo…** → seleziona `manifest.json`
+
+> Per uso permanente su Firefox stabile le estensioni non firmate possono richiedere Developer Edition / Nightly.
 
 ---
 
@@ -33,7 +70,6 @@ ClasseStorta:
 - Tema chiaro/scuro anche in fase di login
 
 ### Sidebar fissa + navigazione
-Pagine supportate:
 
 | Sezione           | Descrizione                            |
 |-------------------|----------------------------------------|
@@ -53,76 +89,31 @@ Pagine supportate:
 - Compiti da oggi in poi (con checkbox "fatto")
 - **To-Do List** personale (salvata in `localStorage`)
 - Widget del registro ufficiale riadattati
-- Orologio e indicatori rapidi
 
 ### Agenda
 - Vista **Elenco** e vista **Calendario mensile**
 - Filtri e ricerca per materia / argomento / verifica
-- Evidenziazione automatica delle **verifiche** e interrogazioni
-- Checkbox per segnare i compiti come completati
-- Navigazione mese precedente/successivo
+- Evidenziazione automatica delle **verifiche**
+- Checkbox compiti completati
 
 ### Voti + Pannello Recupero
-- Elenco voti con fascia colore (verde / ambra / rosso)
+- Fascia colore (verde / ambra / rosso)
 - Medie per periodo
-- **Pannello recupero** che calcola quanti voti servono per raggiungere la sufficienza
-- Filtri per materia e periodo
+- **Pannello recupero** (voti necessari per la sufficienza)
 
-### Altre sezioni migliorate
-- **Lezioni**: docenti mostrati come co-autori
-- **Bacheca**: layout a schede leggibili
-- **Assenze**: riepilogo chiaro e ordinato
-- **Note disciplinari**: visualizzazione pulita
-- **Materiali**: accesso rapido ai file
-
-### Tema e personalizzazione
-- **Dark** (predefinito) · **Light** · **Auto** (segue il sistema)
-- Font Inter + JetBrains Mono
-- Design system coerente (indigo, verde, ambra, rosso)
-- Sidebar che diventa bottom-nav su mobile (`max-width: 780px`)
-
-### Extra
-- Possibilità di tornare al **sito originale** in un click
-- Tutte le preferenze salvate in `localStorage` (`cm-*`)
-- Nessuna richiesta di permessi speciali (`@grant none`)
-- Funziona su tutti i sottodomini `*.spaggiari.eu`
+### Tema
+- **Dark** (predefinito) · **Light** · **Auto**
+- Responsive: sidebar → bottom-nav su mobile
 
 ---
 
-## Installazione
+## Branch del repository
 
-1. Installa un gestore di userscript:
-   - [Tampermonkey](https://www.tampermonkey.net/) (consigliato)
-   - [Violentmonkey](https://violentmonkey.github.io/)
-   - [Greasemonkey](https://www.greasespot.net/)
-
-2. **Installa lo script completo da Greasy Fork** (consigliato — aggiornamenti automatici):
-
-   → [**ClasseStorta su Greasy Fork**](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva)
-
-3. Vai su [web.spaggiari.eu](https://web.spaggiari.eu) e accedi.  
-   L'interfaccia ClasseStorta si attiverà automaticamente.
-
----
-
-## Come disattivare / tornare all'originale
-
-- Nella sidebar clicca **"Sito originale"**
-- Oppure disattiva lo script dal gestore di userscript
-
----
-
-## Struttura del progetto
-
-```
-ClasseStorta/
-├── ClasseStorta.user.js   # Puntatore + metadati (sorgente completo su Greasy Fork)
-├── LICENSE               # MIT
-└── README.md             # Questo file
-```
-
-Il sorgente completo (~100 KB) viene mantenuto e aggiornato su **Greasy Fork**.  
-Questo repository è la home GitHub del progetto e contiene la documentazione di tutte le funzionalità.
+| Branch | Contenuto |
+|--------|-----------|
+| `main` | Documentazione, licenza, overview |
+| [`extension/chromium`](https://github.com/hackyday/ClasseStorta/tree/extension/chromium) | Estensione Manifest V3 |
+| [`extension/firefox`](https://github.com/hackyday/ClasseStorta/tree/extension/firefox) | Estensione Manifest V2 (Firefox) |
 
 ---
 
@@ -132,15 +123,14 @@ Questo repository è la home GitHub del progetto e contiene la documentazione di
 - Shadow DOM per isolamento CSS
 - CSS custom properties + temi
 - `localStorage` per preferenze e To-Do
-- Font Google (Inter, JetBrains Mono)
 
 ---
 
 ## Note importanti
 
 - ClasseStorta **non** modifica i dati sul server: legge e presenta solo ciò che ClasseViva già espone.
-- È un progetto non ufficiale e indipendente da Spaggiari.
-- Compatibile con account Famiglia e (parzialmente) Studenti, a seconda delle pagine esposte.
+- Progetto non ufficiale e indipendente da Spaggiari.
+- Compatibile con account Famiglia e (parzialmente) Studenti.
 
 ---
 
@@ -155,4 +145,4 @@ MIT © mirko messina / hackyday
 - Autore: **mirko messina** ([hackyday](https://github.com/hackyday))
 - Pubblicato originariamente su [Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva)
 
-Se ti è utile, lascia una stella ⭐ e segnala eventuali bug o miglioramenti!
+Se ti è utile, lascia una stella ⭐!
