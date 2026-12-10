@@ -26,6 +26,10 @@
       "all_frames": false
     }
   ],
-  "host_permissions": ["https://*.spaggiari.eu/*"],
+  "host_permissions": [
+    "https://*.spaggiari.eu/*",
+    "https://update.greasyfork.org/*",
+    "https://greasyfork.org/*"
+  ],
   "permissions": ["storage"]
 }
