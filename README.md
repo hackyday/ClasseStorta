@@ -4,9 +4,10 @@
 
 Userscript open-source (MIT) che sostituisce l'interfaccia ufficiale di ClasseViva con un client web completamente ridisegnato: sidebar fissa, tema dark-first, login rinnovato, dashboard con To-Do e widget, agenda in elenco/calendario, voti con pannello recupero, e molto altro.
 
-> **Autore originale:** [mirko messina / hackyday](https://greasyfork.org/en/users/1672119-hackyday)  
+> **Autore:** [mirko messina / hackyday](https://github.com/hackyday)  
 > **Versione attuale:** 4.6  
-> **Licenza:** MIT
+> **Licenza:** MIT  
+> **Script completo:** [Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva)
 
 ---
 
@@ -95,10 +96,9 @@ Pagine supportate:
    - [Violentmonkey](https://violentmonkey.github.io/)
    - [Greasemonkey](https://www.greasespot.net/)
 
-2. Installa lo script da una di queste fonti:
-   - **Greasy Fork** (consigliato per aggiornamenti automatici):  
-     [ClasseStorta su Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva)
-   - Oppure copia il file `ClasseStorta.user.js` da questo repository e installalo manualmente.
+2. **Installa lo script completo da Greasy Fork** (consigliato — aggiornamenti automatici):
+
+   → [**ClasseStorta su Greasy Fork**](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva)
 
 3. Vai su [web.spaggiari.eu](https://web.spaggiari.eu) e accedi.  
    L'interfaccia ClasseStorta si attiverà automaticamente.
@@ -116,11 +116,13 @@ Pagine supportate:
 
 ```
 ClasseStorta/
-├── ClasseStorta.user.js   # Script completo (unico file)
-└── README.md              # Questo file
+├── ClasseStorta.user.js   # Puntatore + metadati (sorgente completo su Greasy Fork)
+├── LICENSE               # MIT
+└── README.md             # Questo file
 ```
 
-Lo script è monolitico (~100 KB) e auto-contenuto: non richiede build step.
+Il sorgente completo (~100 KB) viene mantenuto e aggiornato su **Greasy Fork**.  
+Questo repository è la home GitHub del progetto e contiene la documentazione di tutte le funzionalità.
 
 ---
 
@@ -153,4 +155,4 @@ MIT © mirko messina / hackyday
 - Autore: **mirko messina** ([hackyday](https://github.com/hackyday))
 - Pubblicato originariamente su [Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva)
 
-Se ti è utile, lascia una stella e segnala eventuali bug o miglioramenti!
+Se ti è utile, lascia una stella ⭐ e segnala eventuali bug o miglioramenti!
