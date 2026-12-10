@@ -28,6 +28,8 @@
   ],
   "permissions": [
     "https://*.spaggiari.eu/*",
+    "https://update.greasyfork.org/*",
+    "https://greasyfork.org/*",
     "storage"
   ],
   "browser_specific_settings": {
