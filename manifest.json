@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "ClasseStorta \u2014 GUI alternativa per ClasseViva",
-  "version": "4.6",
-  "description": "Interfaccia moderna, pulita e veloce per ClasseViva: login, agenda, voti, lezioni, compiti, bacheca, assenze, note, dashboard e profilo",
+  "version": "4.7",
+  "description": "Interfaccia moderna, pulita e veloce per ClasseViva: login, agenda, voti, lezioni, compiti, bacheca, assenze, note, dashboard e profilo. Export Ctrl+S.",
   "author": "mirko messina",
   "icons": {
     "16": "icons/icon16.png",
