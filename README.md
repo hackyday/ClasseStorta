@@ -5,7 +5,7 @@
 Userscript e **estensioni browser** open-source (MIT) che sostituiscono l'interfaccia ufficiale di ClasseViva con un client web completamente ridisegnato: sidebar fissa, tema dark-first, login rinnovato, dashboard con To-Do e widget, agenda in elenco/calendario, voti con pannello recupero, e molto altro.
 
 > **Autore:** [mirko messina / hackyday](https://github.com/hackyday)  
-> **Versione attuale:** 4.6  
+> **Versione attuale:** 4.7  
 > **Licenza:** MIT  
 > **Script completo:** [Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva)
 
@@ -19,7 +19,7 @@ Userscript e **estensioni browser** open-source (MIT) che sostituiscono l'interf
 | **Chromium** (Chrome, Edge, Brave, Opera, Arc…) | branch [`extension/chromium`](https://github.com/hackyday/ClasseStorta/tree/extension/chromium) | Manifest V3 |
 | **Firefox** | branch [`extension/firefox`](https://github.com/hackyday/ClasseStorta/tree/extension/firefox) | Manifest V2 + gecko id |
 
-I pacchetti offline completi (`.zip` / `.xpi` con `content.js` integrato) sono nella **Release v4.6** (o generabili dalle cartelle dei branch).
+I pacchetti offline completi (`.zip` / `.xpi` con `content.js` integrato) sono nella **Release v4.7** (o generabili dalle cartelle dei branch).
 
 ---
 
@@ -100,6 +100,14 @@ ClasseStorta:
 - Fascia colore (verde / ambra / rosso)
 - Medie per periodo
 - **Pannello recupero** (voti necessari per la sufficienza)
+
+### Export pagina (Ctrl+S / Cmd+S)
+
+Su **ogni pagina** dell'interfaccia:
+
+- Premi **Ctrl+S** (o **Cmd+S** su Mac)
+- Scegli il formato: JSON, Markdown, CSV, ICS (agenda), TXT, HTML, PDF
+- Il file è costruito dai dati della pagina corrente (voti con medie, eventi agenda, todo, tabelle…), non un export generico
 
 ### Tema
 - **Dark** (predefinito) · **Light** · **Auto**

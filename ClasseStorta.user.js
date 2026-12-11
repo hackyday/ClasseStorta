@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         ClasseStorta — GUI alternativa per ClasseViva
 // @namespace    ClasseStorta-userscript
-// @version      4.6
+// @version      4.7
 // @author       mirko messina
 // @license      MIT
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=spaggiari.eu
@@ -17,14 +17,16 @@
 // ==/UserScript==
 
 /*
- * ClasseStorta v4.6
+ * ClasseStorta v4.7
  *
- * Il sorgente completo (~100 KB) è pubblicato e aggiornato su Greasy Fork:
+ * Il sorgente completo è pubblicato e aggiornato su Greasy Fork:
  * https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva
  *
- * Installa da lì per ricevere gli aggiornamenti automatici.
- * Questo repository contiene la documentazione completa delle funzionalità
- * (vedi README.md) e serve come home del progetto su GitHub.
+ * Novità v4.7: Ctrl+S / Cmd+S apre un popup di export multi-formato
+ * (JSON, Markdown, CSV, ICS, TXT, HTML, PDF) con file personalizzati per pagina.
+ *
+ * Installa da Greasy Fork per ricevere gli aggiornamenti automatici.
+ * Questo repository contiene la documentazione e le estensioni browser.
  *
  * Licenza: MIT
  * Autore: mirko messina / hackyday
