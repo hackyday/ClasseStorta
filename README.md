@@ -4,10 +4,12 @@
 
 Userscript e **estensioni browser** open-source (MIT) che sostituiscono l'interfaccia ufficiale di ClasseViva con un client web completamente ridisegnato: sidebar fissa, tema dark-first, login rinnovato, dashboard con To-Do e widget, agenda in elenco/calendario, voti con pannello recupero, e molto altro.
 
-> **Autore:** [mirko messina / hackyday](https://github.com/hackyday)  
-> **Versione attuale:** 4.6  
-> **Licenza:** MIT  
-> **Script completo:** [Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva)
+> **Autore:** [mirko messina / hackyday](https://github.com/hackyday)
+> **Versione del sorgente nel repository:** 4.7
+> **Ultima release distribuita:** 4.6
+> **Licenza:** MIT
+> **Sorgente completo:** [`ClasseStorta.user.js`](ClasseStorta.user.js)
+> **Installazione con aggiornamenti automatici:** [Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva)
 
 ---
 
@@ -20,6 +22,7 @@ Userscript e **estensioni browser** open-source (MIT) che sostituiscono l'interf
 | **Firefox** | branch [`extension/firefox`](https://github.com/hackyday/ClasseStorta/tree/extension/firefox) | Manifest V2 + gecko id |
 
 I pacchetti offline completi (`.zip` / `.xpi` con `content.js` integrato) sono nella **Release v4.6** (o generabili dalle cartelle dei branch).
+La scorciatoia di esportazione descritta qui è nel sorgente 4.7; la release 4.6 e la copia pubblicata su Greasy Fork devono essere aggiornate per includerla nelle installazioni già distribuite.
 
 ---
 
@@ -105,13 +108,19 @@ ClasseStorta:
 - **Dark** (predefinito) · **Light** · **Auto**
 - Responsive: sidebar → bottom-nav su mobile
 
+### Esportazione della pagina
+- Premi **Ctrl+S** (o **⌘+S** su Mac) in una pagina di ClasseStorta per aprire il selettore di esportazione.
+- Scarica i dati della sezione corrente, rispettando i contenuti e i filtri visualizzati, in **JSON**, **Markdown**, **CSV**, **HTML** o **testo**.
+- Per il **PDF** si apre la finestra di stampa del browser: scegli “Salva come PDF”.
+- L’esportazione viene generata nel browser e non invia i dati a servizi esterni.
+
 ---
 
 ## Branch del repository
 
 | Branch | Contenuto |
 |--------|-----------|
-| `main` | Documentazione, licenza, overview |
+| `main` | Userscript completo, documentazione e licenza |
 | [`extension/chromium`](https://github.com/hackyday/ClasseStorta/tree/extension/chromium) | Estensione Manifest V3 |
 | [`extension/firefox`](https://github.com/hackyday/ClasseStorta/tree/extension/firefox) | Estensione Manifest V2 (Firefox) |
 
