@@ -16,8 +16,8 @@ Userscript open-source (MIT) che sostituisce l'interfaccia ufficiale di ClasseVi
 | Canale | Link | Note |
 |--------|------|------|
 | **Userscript (consigliato)** | [Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva) | Aggiornamenti automatici con Tampermonkey / Violentmonkey |
-| **Estensione Chromium** (loader) | [Release](https://github.com/hackyday/ClasseStorta/releases) → `ClasseStorta-chromium-loader-*.zip` | Chrome, Edge, Brave, Opera, Arc… (Modalità sviluppatore) |
-| **Estensione Firefox** (loader) | [Release](https://github.com/hackyday/ClasseStorta/releases) → `ClasseStorta-firefox-loader-*.zip` | Firefox (Developer Edition / Nightly per uso permanente) |
+| **Estensione Chromium** (loader) | [Release](https://github.com/hackyday/ClasseStorta/releases) → `ClasseStorta-chromium-loader.zip` | Chrome, Edge, Brave, Opera, Arc… (Modalità sviluppatore) |
+| **Estensione Firefox** (loader) | [Release](https://github.com/hackyday/ClasseStorta/releases) → `ClasseStorta-firefox-loader.zip` | Firefox (Developer Edition / Nightly per uso permanente) |
 
 Le estensioni sono **solo loader**: scaricano e iniettano sempre l’ultima versione pubblicata su Greasy Fork.  
 **Non pubblicare lo script su altre piattaforme** — un solo punto di verità: Greasy Fork.
@@ -129,7 +129,7 @@ Su **ogni pagina**: JSON, Markdown, CSV, ICS, TXT, HTML, PDF costruiti dai dati 
 - ClasseStorta **non** modifica i dati sul server: legge e presenta solo ciò che ClasseViva già espone.
 - Progetto non ufficiale e indipendente da Spaggiari.
 - Compatibile con account Famiglia e (parzialmente) Studenti.
-- **Distribuzione unica:** Greasy Fork. Le estensioni sono solo loader.
+- **Distribuzione unica:** Greasy Fork. Le estensioni sono solo loader (versione interna fissa, non legata allo script).
 
 ---
 
