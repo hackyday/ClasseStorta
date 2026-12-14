@@ -1,5 +1,5 @@
-// ClasseStorta content script (loader)
-// Full offline bundle is in the release ZIP. This loader pulls the latest from Greasy Fork.
+// ClasseStorta content script — pure loader
+// Carica sempre l'ultima versione da Greasy Fork. Nessun codice offline incluso.
 (function () {
   'use strict';
   const URLS = [
@@ -33,7 +33,7 @@
         console.warn('[ClasseStorta] fetch failed', url, e);
       }
     }
-    console.error('[ClasseStorta] impossibile caricare lo script. Usa lo ZIP offline dalla Release.');
+    console.error('[ClasseStorta] impossibile caricare lo script da Greasy Fork. Controlla la connessione o installa il userscript da Greasy Fork.');
   }
 
   if (document.readyState === 'loading') {

@@ -1,25 +1,28 @@
-# ClasseStorta \u2014 Estensione Chromium
+# ClasseStorta — Estensione Chromium (loader)
 
-Estensione per browser basati su **Chromium** (Chrome, Edge, Brave, Opera, Arc, Vivaldi, \u2026).
+Estensione **loader** per browser basati su Chromium (Chrome, Edge, Brave, Opera, Arc, Vivaldi…).
 
-## Installazione (modalit\u00e0 sviluppatore)
+Non contiene il codice dell’interfaccia: al caricamento di ClasseViva scarica e inietta **sempre l’ultima versione** pubblicata su [Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva).
 
-1. Apri `chrome://extensions` (o `edge://extensions`, ecc.)
-2. Attiva **Modalit\u00e0 sviluppatore**
-3. Clicca **Carica estensione non pacchettizzata**
-4. Seleziona questa cartella (branch `extension/chromium`) oppure estrai lo zip della [Release](https://github.com/hackyday/ClasseStorta/releases)
+## Installazione (modalità sviluppatore)
 
-## Cosa fa
+1. Estrai questo ZIP
+2. Apri `chrome://extensions` (o `edge://extensions`, ecc.)
+3. Attiva **Modalità sviluppatore**
+4. **Carica estensione non pacchettizzata** → seleziona questa cartella
 
-Sostituisce l\u2019interfaccia ufficiale di ClasseViva con la GUI moderna di ClasseStorta (stesso codice del userscript v4.6).
+## Perché un loader?
+
+- Un solo punto di pubblicazione dello script: **Greasy Fork**
+- Aggiornamenti automatici senza dover rilasciare nuove versioni dell’estensione
+- Stesso codice esatto del userscript
 
 ## Permessi
 
-- Accesso a `https://*.spaggiari.eu/*`
-- `storage` (preferenze locali)
+- `https://*.spaggiari.eu/*` — per iniettare l’interfaccia
+- `https://update.greasyfork.org/*` e `https://greasyfork.org/*` — per scaricare lo script
+- `storage` — preferenze locali
 
-Nessun altro permesso. I dati restano sul registro ufficiale.
+## Licenza
 
-## Branch
-
-Questo branch contiene solo i file dell\u2019estensione Chromium (Manifest V3).
+MIT © mirko messina / hackyday

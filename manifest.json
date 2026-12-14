@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "ClasseStorta \u2014 GUI alternativa per ClasseViva",
+  "name": "ClasseStorta — GUI alternativa per ClasseViva",
   "version": "4.7",
-  "description": "Interfaccia moderna, pulita e veloce per ClasseViva: login, agenda, voti, lezioni, compiti, bacheca, assenze, note, dashboard e profilo. Export Ctrl+S.",
+  "description": "Loader per ClasseStorta: interfaccia moderna per ClasseViva. Aggiornamenti automatici da Greasy Fork.",
   "author": "mirko messina",
   "icons": {
     "16": "icons/icon16.png",
