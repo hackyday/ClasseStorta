@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "ClasseStorta — GUI alternativa per ClasseViva",
   "version": "1.0.0",
-  "description": "Loader per ClasseStorta: interfaccia moderna per ClasseViva. Aggiornamenti automatici da Greasy Fork.",
+  "description": "Interfaccia moderna per ClasseViva. Aggiornata da Greasy Fork.",
   "author": "mirko messina",
   "icons": {
     "16": "icons/icon16.png",
@@ -27,9 +27,13 @@
     }
   ],
   "host_permissions": [
-    "https://*.spaggiari.eu/*",
-    "https://update.greasyfork.org/*",
-    "https://greasyfork.org/*"
+    "https://*.spaggiari.eu/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["script.js"],
+      "matches": ["https://*.spaggiari.eu/*"]
+    }
   ],
   "permissions": ["storage"]
 }
