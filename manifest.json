@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "ClasseStorta — GUI alternativa per ClasseViva",
-  "version": "4.7",
+  "version": "1.0.0",
   "description": "Loader per ClasseStorta: interfaccia moderna per ClasseViva. Aggiornamenti automatici da Greasy Fork.",
   "author": "mirko messina",
   "icons": {
