@@ -2,49 +2,45 @@
 
 **GUI alternativa moderna, pulita e veloce per [ClasseViva](https://web.spaggiari.eu)**
 
-Userscript e **estensioni browser** open-source (MIT) che sostituiscono l'interfaccia ufficiale di ClasseViva con un client web completamente ridisegnato: sidebar fissa, tema dark-first, login rinnovato, dashboard con To-Do e widget, agenda in elenco/calendario, voti con pannello recupero, e molto altro.
+Userscript open-source (MIT) che sostituisce l'interfaccia ufficiale di ClasseViva con un client web completamente ridisegnato: sidebar fissa, tema dark-first, login rinnovato, dashboard con To-Do e widget, agenda in elenco/calendario, voti con pannello recupero, e molto altro.
 
 > **Autore:** [mirko messina / hackyday](https://github.com/hackyday)  
 > **Versione attuale:** 4.7  
 > **Licenza:** MIT  
-> **Script completo:** [Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva)
+> **Pubblicazione ufficiale:** [Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva)
 
 ---
 
-## Download / versioni
+## Download / installazione
 
-| Versione | Branch / link | Formato |
-|----------|---------------|---------|
-| **Userscript** | [Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva) | `.user.js` (Tampermonkey / Violentmonkey) |
-| **Chromium** (Chrome, Edge, Brave, Opera, Arc…) | branch [`extension/chromium`](https://github.com/hackyday/ClasseStorta/tree/extension/chromium) | Manifest V3 |
-| **Firefox** | branch [`extension/firefox`](https://github.com/hackyday/ClasseStorta/tree/extension/firefox) | Manifest V2 + gecko id |
+| Canale | Link | Note |
+|--------|------|------|
+| **Userscript (consigliato)** | [Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva) | Aggiornamenti automatici con Tampermonkey / Violentmonkey |
+| **Estensione Chromium** (loader) | [Release](https://github.com/hackyday/ClasseStorta/releases) → `ClasseStorta-chromium-loader-*.zip` | Chrome, Edge, Brave, Opera, Arc… (Modalità sviluppatore) |
+| **Estensione Firefox** (loader) | [Release](https://github.com/hackyday/ClasseStorta/releases) → `ClasseStorta-firefox-loader-*.zip` | Firefox (Developer Edition / Nightly per uso permanente) |
 
-I pacchetti offline completi (`.zip` / `.xpi` con `content.js` integrato) sono nella **Release v4.7** (o generabili dalle cartelle dei branch).
+Le estensioni sono **solo loader**: scaricano e iniettano sempre l’ultima versione pubblicata su Greasy Fork.  
+**Non pubblicare lo script su altre piattaforme** — un solo punto di verità: Greasy Fork.
 
 ---
 
-## Installazione
-
-### 1. Userscript (consigliato per aggiornamenti automatici)
+## Installazione userscript
 
 1. Installa [Tampermonkey](https://www.tampermonkey.net/) o [Violentmonkey](https://violentmonkey.github.io/)
 2. Installa da [Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva)
 3. Apri [web.spaggiari.eu](https://web.spaggiari.eu)
 
-### 2. Estensione Chromium
+---
 
-1. Scarica / clona il branch `extension/chromium`, **oppure** estrai lo zip della release
-2. Apri `chrome://extensions` (o `edge://extensions`)
-3. Attiva **Modalità sviluppatore**
-4. **Carica estensione non pacchettizzata** → seleziona la cartella dell'estensione
+## Estensioni (loader)
 
-### 3. Estensione Firefox
+### Chromium
+1. Scarica e estrai lo ZIP dalla Release
+2. `chrome://extensions` → Modalità sviluppatore → Carica estensione non pacchettizzata
 
-1. Scarica / clona il branch `extension/firefox`, **oppure** usa il file `.xpi` della release
-2. Apri `about:debugging#/runtime/this-firefox`
-3. **Carica componente aggiuntivo temporaneo…** → seleziona `manifest.json`
-
-> Per uso permanente su Firefox stabile le estensioni non firmate possono richiedere Developer Edition / Nightly.
+### Firefox
+1. Scarica e estrai lo ZIP dalla Release
+2. `about:debugging#/runtime/this-firefox` → Carica componente aggiuntivo temporaneo → `manifest.json`
 
 ---
 
@@ -66,7 +62,6 @@ ClasseStorta:
 - Schermata di accesso moderna e centrata
 - Supporto completo a **credenziali**, **SPID** e **CIE**
 - Toggle visibilità password
-- Gestione cookie e messaggi di errore nativi
 - Tema chiaro/scuro anche in fase di login
 
 ### Sidebar fissa + navigazione
@@ -102,12 +97,7 @@ ClasseStorta:
 - **Pannello recupero** (voti necessari per la sufficienza)
 
 ### Export pagina (Ctrl+S / Cmd+S)
-
-Su **ogni pagina** dell'interfaccia:
-
-- Premi **Ctrl+S** (o **Cmd+S** su Mac)
-- Scegli il formato: JSON, Markdown, CSV, ICS (agenda), TXT, HTML, PDF
-- Il file è costruito dai dati della pagina corrente (voti con medie, eventi agenda, todo, tabelle…), non un export generico
+Su **ogni pagina**: JSON, Markdown, CSV, ICS, TXT, HTML, PDF costruiti dai dati della pagina corrente.
 
 ### Tema
 - **Dark** (predefinito) · **Light** · **Auto**
@@ -119,9 +109,9 @@ Su **ogni pagina** dell'interfaccia:
 
 | Branch | Contenuto |
 |--------|-----------|
-| `main` | Documentazione, licenza, overview |
-| [`extension/chromium`](https://github.com/hackyday/ClasseStorta/tree/extension/chromium) | Estensione Manifest V3 |
-| [`extension/firefox`](https://github.com/hackyday/ClasseStorta/tree/extension/firefox) | Estensione Manifest V2 (Firefox) |
+| `main` | Documentazione, licenza, source userscript di riferimento |
+| [`extension/chromium`](https://github.com/hackyday/ClasseStorta/tree/extension/chromium) | Estensione loader Manifest V3 |
+| [`extension/firefox`](https://github.com/hackyday/ClasseStorta/tree/extension/firefox) | Estensione loader Manifest V2 (Firefox) |
 
 ---
 
@@ -139,6 +129,7 @@ Su **ogni pagina** dell'interfaccia:
 - ClasseStorta **non** modifica i dati sul server: legge e presenta solo ciò che ClasseViva già espone.
 - Progetto non ufficiale e indipendente da Spaggiari.
 - Compatibile con account Famiglia e (parzialmente) Studenti.
+- **Distribuzione unica:** Greasy Fork. Le estensioni sono solo loader.
 
 ---
 
@@ -151,6 +142,6 @@ MIT © mirko messina / hackyday
 ## Crediti
 
 - Autore: **mirko messina** ([hackyday](https://github.com/hackyday))
-- Pubblicato originariamente su [Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva)
+- Pubblicato su [Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva)
 
 Se ti è utile, lascia una stella ⭐!
