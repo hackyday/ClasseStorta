@@ -1,19 +1,29 @@
-# ClasseStorta \u2014 Estensione Firefox
+# ClasseStorta — Estensione Firefox (loader)
 
-Estensione per **Mozilla Firefox** (e fork compatibili).
+Estensione **loader** per Firefox.
 
-## Installazione
+Non contiene il codice dell’interfaccia: al caricamento di ClasseViva scarica e inietta **sempre l’ultima versione** pubblicata su [Greasy Fork](https://greasyfork.org/en/scripts/610207-classestorta-gui-alternativa-per-classeviva).
 
-### Temporanea (sviluppo)
-1. Apri `about:debugging#/runtime/this-firefox`
-2. **Carica componente aggiuntivo temporaneo\u2026**
-3. Seleziona `manifest.json` di questa cartella
+## Installazione (temporanea / Developer Edition)
 
-### Permanente
-Scarica il file `.xpi` dalla [Release](https://github.com/hackyday/ClasseStorta/releases) e aprilo con Firefox.
+1. Estrai questo ZIP
+2. Apri `about:debugging#/runtime/this-firefox`
+3. **Carica componente aggiuntivo temporaneo…** → seleziona `manifest.json`
 
-> Su Firefox stabile le estensioni non firmate possono richiedere Firefox Developer Edition / Nightly, oppure `xpinstall.signatures.required = false` in `about:config`.
+> Su Firefox stabile le estensioni non firmate richiedono Developer Edition / Nightly per uso permanente.
 
-## Branch
+## Perché un loader?
 
-Questo branch contiene i file dell\u2019estensione Firefox (Manifest V2 + gecko id).
+- Un solo punto di pubblicazione dello script: **Greasy Fork**
+- Aggiornamenti automatici senza dover rilasciare nuove versioni dell’estensione
+- Stesso codice esatto del userscript
+
+## Permessi
+
+- `https://*.spaggiari.eu/*`
+- `https://update.greasyfork.org/*` e `https://greasyfork.org/*`
+- `storage`
+
+## Licenza
+
+MIT © mirko messina / hackyday
